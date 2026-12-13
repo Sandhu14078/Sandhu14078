@@ -2,6 +2,12 @@
 
 I like building programs that let you **watch an algorithm make a decision**. In one project, you can race four search algorithms through the same maze. In another, you can see why a search result landed at the top of the list.
 
+**[Explore my interactive portfolio ↗](https://sandhu14078.github.io/)**
+
+## Languages and tools
+
+![C++, Python, SFML, CMake, Git and Cisco](assets/tools.svg)
+
 ## Selected projects
 
 | Project | What to try | Built with |
@@ -16,3 +22,9 @@ I like building programs that let you **watch an algorithm make a decision**. In
 I also explore [glacial lake flood detection](https://github.com/Sandhu14078/GLOF-Disaster-Detection-System) with Python and machine learning, and [enterprise network design](https://github.com/Sandhu14078/SmartMall-Enterprise-Network) with Cisco Packet Tracer.
 
 [Browse all my repositories →](https://github.com/Sandhu14078?tab=repositories)
+
+## GitHub activity
+
+![GitHub statistics and an animated snake visiting my public contribution days](assets/activity.svg)
+
+<sub>Daily snapshot · Contributions and active days cover the last year. Repository and star counts cover public repositories I own, excluding forks. Icons from [Simple Icons](https://simpleicons.org/).</sub>
