@@ -12,6 +12,7 @@ I like building programs that let you **watch an algorithm make a decision**. In
 
 | Project | What to try | Built with |
 | :--- | :--- | :--- |
+| [DriveLens](https://github.com/Sandhu14078/DriveLens) | Change a driver’s insurance history in the [live demo](https://sandhu14078.github.io/DriveLens/) to see how it affects expected claim costs. | Python · XGBoost · JavaScript |
 | [Hollowlight](https://github.com/Sandhu14078/Hollowlight-AI-Maze) | Compare BFS, DFS, uniform-cost search and A* in a playable maze. | Python · Pygame |
 | [Dispatch Route](https://github.com/Sandhu14078/dispatch-route) | Follow an ambulance from dispatch to pickup and then to a hospital with the right services. | C++17 · SFML |
 | [Grove](https://github.com/Sandhu14078/Grove-Study-Browser) | Search for `binary serch`, accept the correction and inspect the heap behind the results. | C++17 · SFML |
